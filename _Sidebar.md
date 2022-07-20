@@ -3,4 +3,4 @@ CSS
 
 
 Laravel
-* [Queues](https://github.com/Ali-Frh/Cheatsheets/wiki/Queues)
+* [Jobs and Queues](https://github.com/Ali-Frh/Cheatsheets/wiki/Jobs-and-Queues)

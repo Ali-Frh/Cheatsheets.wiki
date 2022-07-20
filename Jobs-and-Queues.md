@@ -12,8 +12,12 @@ php artisan job:work --queue=default
 ```
 
 ### Dispatching (add to queue):
-first of all **use App\Jobs\JobName**\
+first of all **use App\Jobs\JobName**
 ```php
 JobName::dispatch($params)->onQueue('QueueName')->delay(now()->addSeconds(20));
 ```
 this will add our job on 'QueueName' and run it after 20 seconds.
+#### Dispatching Imediately:
+```php
+JobName::dispatchNow($params)->onQueue('QueueName');
+```

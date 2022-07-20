@@ -1,5 +1,5 @@
-## Queues:
-### Make Queue:
+## Jobs and Queues:
+### Make Job:
 ```bash
 php artisan make:job JobName
 ```

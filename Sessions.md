@@ -30,3 +30,9 @@ BECAUSE exists checks Key and has checks Value.
 ```php
 session()->forget('Key');
  ```
+
+### Delete whole session:
+```php
+session()->flush();
+```
+it makes session() = []

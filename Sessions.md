@@ -8,9 +8,20 @@ session()->put('Key', 'Value');
 // or Shortly:
 session(['Key' => 'Value']);
 ```
-#### Get:
+#### Retrieve it:
 ```php
 session()->get('Key');
 // or Shortly:
 session('Key');
 ```
+### sessions()->all();
+it contains:
+* _token => User Unique Identifier
+* _previous => Prev. Page that user visited
+* _flash => old and new
+* any key that you saved in session...
+
+### Exists vs Has:
+if for example we have a Key with **null** value,\
+the **session()->exists('Key')** says **true** But **session()->has('Key')** says **false**\
+BECAUSE exists checks Key and has checks Value.

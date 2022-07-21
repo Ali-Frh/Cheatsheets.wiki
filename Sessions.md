@@ -18,7 +18,7 @@ session('Key');
 it contains:
 * _token => User Unique Identifier
 * _previous => Prev. Page that user visited
-* _flash => old and new
+* _flash => has old and new child, its for flash keys
 * any key that you saved in session...
 
 ### Exists vs Has:
@@ -35,4 +35,25 @@ session()->forget('Key');
 ```php
 session()->flush();
 ```
-it makes session() = []
+it makes session() = [ ]
+
+### FLASH:
+it make a session key that only available on next request and after that it vanish.\
+good for status messages
+
+```php
+ session()->flash('Key','Value');
+//there is no ['key'=>'val'] form on flash
+```
+
+### reflash:
+makes flashed key available on the next-er request
+```php
+session()->reflash()
+```
+
+### keep:
+makes flashed key Eternal!
+```php
+session()->keep(['Key']);
+```

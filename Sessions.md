@@ -6,7 +6,7 @@ points: tracking that this request belongs to a user that send us previous one.
 ```php
 session()->put('Key', 'Value');
 // or Shortly:
-session(['Key' => 'Value']);
+session(['Key1' => 'Value1','Key2' => 'Value2']);
 ```
 #### Retrieve it:
 ```php
@@ -25,3 +25,8 @@ it contains:
 if for example we have a Key with **null** value,\
 the **session()->exists('Key')** says **true** But **session()->has('Key')** says **false**\
 BECAUSE exists checks Key and has checks Value.
+
+### Remove a Key:
+```php
+session()->forget('Key');
+ ```
